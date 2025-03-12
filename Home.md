@@ -1,30 +1,30 @@
-# Hexapod
+TODO - add photo
 
-![Manufactured Motion Logo](Images/banner_w_hexapod.png)
+1. [What is Manufactured Motion?]()
+2. [What is a Hexapod?]()
+3. [Our Hexapod]()
+4. [Project History]()
+5. [Our goals]()
 
-## Introduction
+# What is Manufactured Motion?
+Manufactured Motion is the combined efforts of three recent college graduates with a passion for robotics! You can find out more about our members in our [About Us wiki page](https://github.com/ManufacturedMotion/Hexapod/wiki/About-Us). Our Hexapod project is our first group project post graduation, and we plan to start many more projects too! Eventually these projects, all of which are open source, will be hosted on our [ManufacturedMotion github page](https://github.com/ManufacturedMotion)! 
 
-In May of 2023 we set out to design a Hexapod (6 legged robot) which would primarily be 3D printed and cost under $500 for parts and materials. This hexapod will eventually be controlled with a wireless controller, have multiple options for maneuverability, and [stretch goal] utilize machine learning to track and follow objects.
+# What is a Hexapod?
+Typically, in robotics, a hexapod refers to a motion control system that has six legs and 3 degrees of freedom both linearly and axially.
 
-We're still in the early stages of this project, as development is slowed down by geographical distance and full time jobs. But we'll get there eventually (and hopefully not too much over budget).
+# Our Hexapod
+In May of 2023 we set out to design a Hexapod which would primarily be 3D printed and cost under $500 for parts and materials. We planned for this hexapod to be controlled with a wireless controller, have multiple options for maneuverability, and [stretch goal] utilize machine learning to track and follow objects.
 
-Who are we?
+So far this project has seen two major design iterations; mk1 and mk2. More details about our Hexapod's design iterations can be found below.
 
-- [Danny Iacobacci](https://www.linkedin.com/in/diacobacci/)
-- [Zack Schwid](https://www.linkedin.com/in/zacharyschwid/)
-- [Dillon Kane](https://www.linkedin.com/in/dillonkane/)
-
-This project is not yet ready for others to recreate as we're still making significant changes to the code, electronics, and CAD files. But this github repo will always have the most up-to-date information and files.
-
-Once this project is closer to completion we will be leaving detailed documentation on how to build one of your own (but note: it is a very involved project).
-
+# Project History
 ## Mk1
 
-This version of the Hexapod will be completed in the summer of 2024. This Hexapod will come in under the $500 budget, utilizing a Raspberry Pi Zero W + Teensy 4.1 for the main command and control interface. While this hexapod was a great proof of concept (it is controllable via a generic bluetooth controller, has one default gait, etc) we quickly realized that this version would be a bottleneck for our ambitions -- both in hardware and software limitations. That's why we decided to end the Mark 1 journey once it is fully walking, and pivot into creating a much feature-full Mk2.
+This version of the Hexapod was completed in the summer of 2024. This iteration's final cost came in under the $500 budget, utilizing a Raspberry Pi Zero W & Teensy 4.1 for the main command and control interface. While this hexapod was a great proof of concept (it is controllable via a generic bluetooth controller, has one default gait, etc.) we quickly realized that this version would be a bottleneck for our ambitions -- both in hardware and software limitations. That's why we decided to end the Mark 1 journey once it is fully walking, and pivot into creating a much feature-full Mk2.
 
-The files for the Mk1 are available, but may be incomplete due to the project pivot. We would encourage anyone wanting to build their own hexapod to wait until we finish Mk2, as we are tracking quite a few limitations in the design. All aspects of the Hexapod are being improved for Mk2, including every 3D printed part and the electronics to be more feature rich.
+The files for the Mk1 are available, but may be incomplete due to the project pivot. We would encourage anyone wanting to build their own hexapod to use our Mk2 resources, as we are tracking quite a few limitations in the Mk1 design. All aspects of the Hexapod are being improved for Mk2, including every 3D printed part and the electronics to be more feature rich.
 
-## Mk1 Project Glossary
+### Mk1 Project Glossary
 
 - [3D Models](<Mk1/Mk1 3D Prints>)
 - [Bill of Materials](<Mk1/Mk1 Bill-of-Materials/BOM.md>)
@@ -34,15 +34,10 @@ The files for the Mk1 are available, but may be incomplete due to the project pi
 
 ## Mk2
 
-We're just getting started on planning for Mark2, but some of the details include:
+Our second iteration upon the Hexapod design utilizes a Raspberry Pi 5 & Teensy 4.1 for our command and control interface. Mk2 also includes a new PCB which includes some major improvements, such as separate voltage lines for direct servo power, for example. The Mk2 design had a full CAD model overhaul which included optimizations to reduce the number of different parts. This CAD overhaul also focused on creating some modular pieces which can be unscrewed and swapped at a later date, removing the need to re-print a large components. This design will be particularly useful for when we eventually mount a lidar camera to our robot -- we are not quite at this point yet and are still looking around for the proper part to incorporate.   
 
-- Raspberry Pi 5
-- Switching over to ROS2 on Ubuntu
-- Redesigned PCB to include new features
-- Improved CAD
+Another great feature of the Mk2 build is that we have swapped to using Ros2 on Ubuntu. By using Ros2 we are able to leverage other open source resources, such as the joy and cmd_vel nodes, while also developing our own!
 
-For more info on what we're planning to change, checkout our Github issues!
-
-## License
+### License
 
 [License](./LICENSE)
