@@ -1,10 +1,10 @@
 TODO - add photo
 
-1. [What is Manufactured Motion?]()
-2. [What is a Hexapod?]()
-3. [Our Hexapod]()
-4. [Project History]()
-5. [Our goals]()
+1. [What is Manufactured Motion?](https://github.com/ManufacturedMotion/Hexapod/wiki/#what-is-manufactured-motion)
+2. [What is a Hexapod?](https://github.com/ManufacturedMotion/Hexapod/wiki/#what-is-a-hexapod)
+3. [Our Hexapod](https://github.com/ManufacturedMotion/Hexapod/wiki/#our-hexapod)
+4. [Project History](https://github.com/ManufacturedMotion/Hexapod/wiki/#project-history)
+5. [Our goals](https://github.com/ManufacturedMotion/Hexapod/wiki/#our-goals)
 
 # What is Manufactured Motion?
 Manufactured Motion is the combined efforts of three recent college graduates with a passion for robotics! You can find out more about our members in our [About Us wiki page](https://github.com/ManufacturedMotion/Hexapod/wiki/About-Us). Our Hexapod project is our first group project post graduation, and we plan to start many more projects too! Eventually these projects, all of which are open source, will be hosted on our [ManufacturedMotion github page](https://github.com/ManufacturedMotion)! 
