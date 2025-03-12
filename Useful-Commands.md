@@ -1,6 +1,6 @@
 The following are useful commands to have handy when experimenting with or debugging your hexapod
 
-## Docker Containers
+# Docker Containers
 The following are commands used to setup or run a docker container for our environment. They would be run from inside the `mk2/code/non_real_time/container/` directory on your pi
 
 * `./init_dev.sh`
@@ -8,7 +8,7 @@ The following are commands used to setup or run a docker container for our envir
 * `./new_dev_shell.sh`
   *  opens a new shell in the container
 
-## Ros2 Packages & Nodes
+# Ros2 Packages & Nodes
 These commands are expected to be run inside of a development container (see above)
 
 * `ros2 launch control xbox.yml`
