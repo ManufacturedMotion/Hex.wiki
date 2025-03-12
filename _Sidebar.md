@@ -1,5 +1,5 @@
 * [Home](https://github.com/ManufacturedMotion/Hexapod/wiki)
 * [About Us](https://github.com/ManufacturedMotion/Hexapod/wiki/About-Us)
 * [Getting Started](https://github.com/ManufacturedMotion/Hexapod/wiki/Getting-Started)
-* [Useful Commands](https://github.com/ManufacturedMotion/Hexapod/wiki/Quick-Links)
-* [Quick Links](https://github.com/ManufacturedMotion/Hexapod/wiki/Useful-Commands)
+* [Useful Commands](https://github.com/ManufacturedMotion/Hexapod/wiki/Useful-Commands)
+* [Quick Links](https://github.com/ManufacturedMotion/Hexapod/wiki/Quick-Links)
