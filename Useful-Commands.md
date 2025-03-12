@@ -1,4 +1,3 @@
-# Useful Commands
 The following are useful commands to have handy when experimenting with or debugging your hexapod
 
 ## Docker Containers
