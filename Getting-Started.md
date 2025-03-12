@@ -44,13 +44,13 @@ This section will walk you through configuring the Raspberry Pi 5 with Ubuntu, D
 
 # Docker Container
 This section discusses setup and use cases of our docker container
-## Initial setup
+## 1. Initial setup
 1. Assure docker and docker-compose are installed on your system and that docker commands can be used without privilege escalation
 2. Navigate to the container directory `mk2/code/non_real_time/container/`
 3. Build the container with ```./build.sh``` (if you are having issues with this, try pasting the .sh file contents and running from cmd line)
 4. Follow the below Development Usage or Production Usage instructions depending on your use case
 
-## Development Usage 
+## 2. Development Usage 
 1. Start the container with ```./init_dev.sh```
 2. Create shells running inside the container with ```./new_dev_shell.sh```
 3. When shutting down use ```./stop_dev.sh```
@@ -62,5 +62,5 @@ This section discusses setup and use cases of our docker container
 - Make sure any system packages or python packages installed get added to ```setup/system-requirements.txt``` or ```setup/python-requirements.txt``` for those packages to be included into the container at the next build
 - For help with running or launching our ros2 nodes and packages please see the [Ros2 Packages and Nodes](https://github.com/ManufacturedMotion/Hexapod/wiki/Useful-Commands#ros2-packages--nodes) section of our Useful Commands wiki
 
-## Production Usage
+## 3. Production Usage
 1. Start the production container with ```./init_prod.sh```
