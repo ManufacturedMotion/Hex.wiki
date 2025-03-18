@@ -1,4 +1,4 @@
-TODO - add photo
+![](https://github.com/ManufacturedMotion/Hexapod/blob/main/Images/banner_full_logo.png)
 
 1. [What is Manufactured Motion?](https://github.com/ManufacturedMotion/Hexapod/wiki/#what-is-manufactured-motion)
 2. [What is a Hexapod?](https://github.com/ManufacturedMotion/Hexapod/wiki/#what-is-a-hexapod)
