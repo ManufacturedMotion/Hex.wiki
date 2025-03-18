@@ -1,4 +1,4 @@
-The following page contains the setup instructions for various software components of our hexapod build.
+The following page contains the setup instructions for various software components of our hexapod Mk2 build.
 
 # Setting up your Raspberry Pi 5
 This section will walk you through configuring the Raspberry Pi 5 with Ubuntu, Docker, and Ros2. 
