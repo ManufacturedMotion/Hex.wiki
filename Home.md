@@ -7,7 +7,7 @@
 5. [Our goals](https://github.com/ManufacturedMotion/Hexapod/wiki/#our-goals)
 
 # What is Manufactured Motion?
-Manufactured Motion is the combined efforts of three recent college graduates with a passion for robotics! You can find out more about our members in our [About Us wiki page](https://github.com/ManufacturedMotion/Hexapod/wiki/About-Us). Our Hexapod project is our first group project post graduation, and we plan to start many more projects too! Eventually these projects, all of which are open source, will be hosted on our [ManufacturedMotion github page](https://github.com/ManufacturedMotion)! 
+Manufactured Motion is the combined efforts of three recent college graduates with a passion for robotics! You can find out more about our members in our [About Us wiki page](https://github.com/ManufacturedMotion/Hexapod/wiki/About-Us). Our Hexapod project is our first group project post graduation, and we plan to start many more projects too! These projects, all of which are open source, will be hosted on our [ManufacturedMotion github page](https://github.com/ManufacturedMotion)! 
 
 # What is a Hexapod?
 Typically, in robotics, a hexapod refers to a motion control system that has six legs and 3 degrees of freedom both linearly and axially.
