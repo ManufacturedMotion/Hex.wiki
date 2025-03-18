@@ -26,17 +26,17 @@ The files for the Mk1 are available, but may be incomplete due to the project pi
 
 ### Mk1 Project Glossary
 
-- [3D Models](<Mk1/Mk1 3D Prints>)
-- [Bill of Materials](<Mk1/Mk1 Bill-of-Materials/BOM.md>)
-- [Teensy Code](./HexapodController/)
-- [Raspberry Pi Zero Code](<Mk1/Mk1_Hexapod_Command>)
-- [Electronics](<./Mk1/Mk1 PCB>)
+- [3D Models](https://github.com/ManufacturedMotion/Hexapod/tree/main/mk1/printed_parts)
+- [Bill of Materials](https://github.com/ManufacturedMotion/Hexapod/tree/main/mk1/bill_of_materials)
+- [Teensy Code](https://github.com/ManufacturedMotion/Hexapod/tree/main/mk1/code/real_time/HexapodController)
+- [Raspberry Pi Zero Code](https://github.com/ManufacturedMotion/Hexapod/tree/main/mk1/code/non_real_time)
+- [Electronics](https://github.com/ManufacturedMotion/Hexapod/tree/main/mk1/electronics)
 
 ## Mk2
 
-Our second iteration upon the Hexapod design utilizes a Raspberry Pi 5 & Teensy 4.1 for our command and control interface. Mk2 also includes a new PCB which includes some major improvements, such as separate voltage lines for direct servo power, for example. The Mk2 design had a full CAD model overhaul which included optimizations to reduce the number of different parts. This CAD overhaul also focused on creating some modular pieces which can be unscrewed and swapped at a later date, removing the need to re-print a large components. This design will be particularly useful for when we eventually mount a lidar camera to our robot -- we are not quite at this point yet and are still looking around for the proper part to incorporate.   
+Our second iteration upon the Hexapod design utilizes a Raspberry Pi 5 & Teensy 4.1 for our command and control interface. Mk2 also includes a new PCB which includes some major improvements, such as separate voltage lines for direct servo power, for example. The Mk2 design had a full CAD model overhaul which included optimizations to reduce the number of different parts. This CAD overhaul also focused on creating some modular pieces which can be unscrewed and swapped at a later date, removing the need to re-print large components. This design will be particularly useful for when we eventually mount a lidar camera to our robot -- we are not quite at this point yet and are still looking around for the proper part to incorporate.   
 
-Another great feature of the Mk2 build is that we have swapped to using Ros2 on Ubuntu. By using Ros2 we are able to leverage other open source resources, such as the joy and cmd_vel nodes, while also developing our own!
+Another great feature of the Mk2 build is that we have swapped to using Ros2 on Ubuntu. By using Ros2 we are able to leverage other open source resources, such as the joy and cmd_vel nodes, while also developing our own! More details on how to launch our nodes from within our repo can be found in the Ros2 Packages and Nodes section of our [Useful Commands wiki](https://github.com/ManufacturedMotion/Hexapod/wiki/Useful-Commands). An example of one of these custom nodes is our teensy gait node, which we use to parse and send movement instructions from the controller to the teensy 4.1!
 
 ### License
 
