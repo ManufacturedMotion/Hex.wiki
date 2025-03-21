@@ -37,7 +37,15 @@ This section will walk you through configuring the Raspberry Pi 5 with Ubuntu, D
 1. Navigate to your `mk2/code/non_real_time/` directory
 2. run `sudo ./setup.sh`
 
-## 5. Connect Xbox Core (Series S, X, etc) Controller
+## 5. Edit boot file to give access to dev port
+
+1. open file with sudo permissions
+`sudo nano /boot/firmware/config.txt`
+2. add this line to the bottom of the file
+`dtoverlay=uart0,ctsrts`
+3. be sure to save your changes!
+
+## 6. Connect Xbox Core (Series S, X, etc) Controller
 
 1. Controllers must have their firmware updated via the Xbox Accessories Windows app to be identified by recent Ubuntu releases.
 2. Once updated, the controller can be connected via Ubuntu's bluetooth UI.
