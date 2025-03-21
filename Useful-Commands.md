@@ -17,10 +17,12 @@ These commands are expected to be run inside of a development container (see abo
   * launches a node responsible for pi <-> teensy serial communication.
 * `ros2 run gait teensy_gait`
   * launches a node that allows the hexapod to be remote controlled with the xbox controller. Operation requires that you have also launched xbox.yml.
-* `ros2 run hexapod_manager led_controller.py`
+* `ros2 run hexapod_manager led_controller`
   * launches a node responsible for controlling the led ring on the bottom of the hexapod. Can be used alongside xbox.yml to give color and mode toggling capabilities. 
 * `ros2 topic echo <topic>` 
   * listens in to the specified topic. available options are `/from_teensy`, `/to_teensy`
+*ros2 launch hexapod_manager user_controlled.yml*
+  * launches the controller, leds, and teensy nodes needed for wireless walking control
 
 
 
