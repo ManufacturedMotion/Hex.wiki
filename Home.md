@@ -13,19 +13,11 @@ Manufactured Motion is the combined efforts of three recent college graduates wi
 Typically, in robotics, a hexapod refers to a motion control system that has six legs and 3 degrees of freedom both linearly and axially.
 
 # Our Hexapod
-<table>
-  <tr>
-    <td style="width: 33%; text-align: center;">
-      <img src="https://github.com/ManufacturedMotion/Hexapod/blob/main/mk2/Images/danny_bot_4.jpg" style="width: 100%; height: auto; max-width: 100%;" />
-    </td>
-    <td style="width: 33%; text-align: center;">
-      <img src="https://github.com/ManufacturedMotion/Hexapod/blob/main/mk2/Images/dillon_bot_2.jpg" style="width: 100%; height: auto; max-width: 100%;" />
-    </td>
-    <td style="width: 33%; text-align: center;">
-      <img src="https://github.com/ManufacturedMotion/Hexapod/blob/main/mk2/Images/dillon_bot_3.jpg" style="width: 100%; height: auto; max-width: 100%;" />
-    </td>
-  </tr>
-</table>
+<img src="https://github.com/ManufacturedMotion/Hexapod/blob/main/mk2/Images/danny_bot_4.jpg" width="33%">
+<img src="https://github.com/ManufacturedMotion/Hexapod/blob/main/mk2/Images/dillon_bot_2.jpg" width="33%">
+<img src="https://github.com/ManufacturedMotion/Hexapod/blob/main/mk2/Images/dillon_bot_3.jpg" width="33%">
+
+
 
 
 
