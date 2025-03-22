@@ -46,10 +46,24 @@ Another great feature of the Mk2 build is that we have swapped to using Ros2 on 
 
 
 ## Mk1
+<p align="center">
+  <img src="https://github.com/ManufacturedMotion/Hexapod/blob/main/mk1/Images/cad.PNG" width="700">
+</p>
 
 This version of the Hexapod was completed in the summer of 2024. This iteration's final cost came in under the $500 budget, utilizing a Raspberry Pi Zero W & Teensy 4.1 for the main command and control interface. While this hexapod was a great proof of concept (it is controllable via a generic bluetooth controller, has one default gait, etc.) we quickly realized that this version would be a bottleneck for our ambitions -- both in hardware and software limitations. That's why we decided to end the Mark 1 journey once it is fully walking, and pivot into creating a much feature-full Mk2.
 
 The files for the Mk1 are available, but may be incomplete due to the project pivot. We would encourage anyone wanting to build their own hexapod to use our Mk2 resources, as we are tracking quite a few limitations in the Mk1 design. All aspects of the Hexapod are being improved for Mk2, including every 3D printed part and the electronics to be more feature rich.
+
+<table>
+  <tr>
+    <td style="width: 50%; text-align: center;">
+      <img src="https://github.com/ManufacturedMotion/Hexapod/blob/main/mk1/Images/pcb_top.PNG" alt="MK1 PCB Top" style="width: 100%; height: auto;"/>
+    </td>
+    <td style="width: 50%; text-align: center;">
+      <img src="https://github.com/ManufacturedMotion/Hexapod/blob/main/mk1/Images/pcb_bottom.PNG" alt="MK1 PCB Bottom" style="width: 100%; height: auto;"/>
+    </td>
+  </tr>
+</table>
 
 ### Mk1 Project Glossary
 
