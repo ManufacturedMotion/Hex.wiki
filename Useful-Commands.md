@@ -43,6 +43,8 @@ When DEBUG is set to 1/True in user_config.hpp, the user is able to send Gcode i
   * The hexapod will execute the `hexapod.walkSetup` function to move to the specified position at the specified speed.
 * `G2 L0S10 L0S20 L0S30 L1S10 L1S20 L1S30 L2S10 L2S20 L2S30 L3S10 L3S20 L3S30 L4S10 L4S20 L4S30 L5S10 L5S20 L5S30`
   * G2 is used to set all 18 motors to a specified position, in this example all motors go to pos 0. Not all motors must be specified, but it is desired. If any motor is not specified in the command, it will may or may not move. Movement will be dependent on a local variable inside of our JSON parsing code. Unspecified motors will always try to move to the last stored position.
+* `G3 L<leg>S<axis><pos>`
+  * G3 is used to tune a specific motor's position. The hexapod executes `heaxpod.moveLegAxisToPos`.
 * `G8 X<x> Y<y> Z<z> R<roll> P<pitch> W<yaw> T<move time>`
   * The hexapod will execute the `hexapod.legEnqueue` function to add a 3 by 1 movement command to the instruction queue.
 * `G9 X<x> Y<y> Z<z> R<roll> P<pitch> W<yaw> V<speed>`
@@ -64,6 +66,8 @@ When DEBUG is set to 1/True in user_config.hpp, the user is able to send Gcode i
   * The hexapod will execute the `hexapod.walkSetup` function to move to the specified position at the specified speed.
 * `{"MV":"MTPS", "L0S1":0,"L0S2":0,"L0S3":0,"L1S1":0,"L1S2":0,"L1S3":0,"L2S1":0,"L2S2":0,"L2S3":0,"L3S1":0,"L3S2":0,"L3S3":0,"L4S1":0,"L4S2":0,"L4S3":0,"L5S1":0,"L5S2":0,"L5S3":0}`
   * MTPS is used to set all 18 motors to a specified position, in this example all motors go to pos 0. Not all motors must be specified, but it is desired. If any motor is not specified in the command, it will may or may not move. Movement will be dependent on a local variable inside of our JSON parsing code. Unspecified motors will always try to move to the last stored position.
+* `{"MV":"TUNE", "L<leg>S<axis>": <pos>}`
+  * TUNE is used to tune a specific motor's position. The hexapod executes `heaxpod.moveLegAxisToPos`.
 * `{"MV": "3B1", "X": <x>, "Y": <y>, "Z": <z>, "ROLL": <roll>, "PTCH": <pitch>, "YAW": <yaw>, "TIME": <move time>}`
   * The hexapod will execute the `hexapod.legEnqueue` function to add a 3 by 1 movement command to the instruction queue.
 * `{"MV": "LMS", "X": <x>, "Y": <y>, "Z": <z>, "ROLL": <roll>, "PTCH": <pitch>, "YAW": <yaw>, "SPD": <speed>}`
