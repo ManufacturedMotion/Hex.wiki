@@ -28,32 +28,8 @@ Here is an rqt graph showcasing the relationship of our custom nodes
   * launches the controller, leds, and teensy nodes needed for wireless walking control
 
 # Serial Commands
-When DEBUG is set to 1/True in user_config.hpp, the user is able to send Gcode instructions to the teensy via serial. The user can also send JSON formatted instructions via serial, regardless of the DEBUG flag's value. The command formats are as follows:
+When LOG_LEVEL is set to a value greater than 1 in user_config.hpp, the user is able to send instructions to the teensy via serial. The command formats are as follows:
 
-## GCODE 
-### Presets
-* `P0`
-  * The hexapod will move all motors to their zero positions
-* `P1`
-  * The hexapod will sit down
-* `P2`
-  * The hexapod will stand up
-
-### Movement Instructions
-* `G0 X<x> Y<y> Z<z> R<roll> P<pitch> W<yaw>`
-  * The hexapod will execute the `hexapod.rapidMove` function to move to the specified position.
-* `G1 X<x> Y<y> Z<z> R<roll> P<pitch> W<yaw> V<speed>`
-  * The hexapod will execute the `hexapod.walkSetup` function to move to the specified position at the specified speed.
-* `G2 L0S10 L0S20 L0S30 L1S10 L1S20 L1S30 L2S10 L2S20 L2S30 L3S10 L3S20 L3S30 L4S10 L4S20 L4S30 L5S10 L5S20 L5S30`
-  * G2 is used to set all 18 motors to a specified position, in this example all motors go to pos 0. Not all motors must be specified, but it is desired. If any motor is not specified in the command, it will may or may not move. Movement will be dependent on a local variable inside of our JSON parsing code. Unspecified motors will always try to move to the last stored position.
-* `G3 L<leg>S<axis><pos>`
-  * G3 is used to tune a specific motor's position. The hexapod executes `heaxpod.moveLegAxisToPos`.
-* `G8 X<x> Y<y> Z<z> R<roll> P<pitch> W<yaw> T<move time>`
-  * The hexapod will execute the `hexapod.legEnqueue` function to add a 3 by 1 movement command to the instruction queue.
-* `G9 X<x> Y<y> Z<z> R<roll> P<pitch> W<yaw> V<speed>`
-  * The hexapod will execute the `hexapod.linearMoveSetup` function to move to the specified position at the specified speed.
-
-## JSON
 ### Presets
 * `{"PRE": "Z"}`
   * The hexapod will move all motors to their zero positions
