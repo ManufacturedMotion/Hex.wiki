@@ -28,13 +28,13 @@ This section will walk you through configuring the Raspberry Pi 5 with Ubuntu, D
 
 ## 3. Download the Docker Image
 
-1. Download the code in [Container Folder](./container). This code does not need to live anywhere specific, but having it in `Documents` is recommended.
+1. Download the code from one of our Hex# repositories. This code does not need to live anywhere specific. Then navigate into the `non_real_time/container` directory
 2. Run `./build.sh`.
 3. Run `./init_dev.sh` or `./init_prod.sh` depending on interfaces required.
 
 ## 4. Run setup script to install other dependencies and create custom cronjobs
 
-1. Navigate to your `mk2/code/non_real_time/` directory
+1. Navigate to your `non_real_time` directory
 2. run `sudo ./setup.sh`
 
 ## 5. Edit boot file to give access to dev port
@@ -54,7 +54,7 @@ This section will walk you through configuring the Raspberry Pi 5 with Ubuntu, D
 This section discusses setup and use cases of our docker container
 ## 1. Initial setup
 1. Assure docker and docker-compose are installed on your system and that docker commands can be used without privilege escalation
-2. Navigate to the container directory `mk2/code/non_real_time/container/`
+2. Navigate to the container directory `non_real_time/container/`
 3. Build the container with ```./build.sh``` (if you are having issues with this, try pasting the .sh file contents and running from cmd line)
 4. Follow the below Development Usage or Production Usage instructions depending on your use case
 
