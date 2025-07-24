@@ -12,7 +12,7 @@ The following are commands used to setup or run a docker container for our envir
 These commands are expected to be run inside of a development container (see above)
 
 Here is an rqt graph showcasing the relationship of our custom nodes
-![ROS2 RQT Graph](https://github.com/ManufacturedMotion/Hexapod/blob/main/mk2/Images/ros2_node_diagram.png)
+![ROS2 RQT Graph](https://github.com/ManufacturedMotion/Hexapod/blob/main/resources/images/Hex2/ros2_node_diagram.png)
 
 * `ros2 launch control xbox.yml`
   * launches the joy and cmd_vel nodes used for communicating with the pi via xbox controller. This launch requires the xbox controller to be on and connected to the pi via bluetooth before being run.
