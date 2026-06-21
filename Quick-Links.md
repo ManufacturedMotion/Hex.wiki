@@ -1,5 +1,0 @@
-* [Hex2 Mechanical BOM](https://docs.google.com/spreadsheets/d/1nSNH1yMX1RCnKzeOJ6oc8cjoijGXfABLivroaHwzo4E/edit?gid=725020257#gid=725020257)
-* [Hex2 Electrical BOM](https://docs.google.com/spreadsheets/d/1nSNH1yMX1RCnKzeOJ6oc8cjoijGXfABLivroaHwzo4E/edit?gid=0#gid=0)
-* [Ros2 Node Relationship Diagram](https://github.com/ManufacturedMotion/Hex/blob/main/resources/images/Hex2/ros2_node_diagram.png)
-* [Our Discord](https://discord.com/invite/v3bbvRtFUr)
-* [Our Instagram](https://www.instagram.com/manufacturedmotion)
