@@ -1,29 +1,8 @@
-![](https://github.com/ManufacturedMotion/Hexapod/blob/main/resources/generic/banner_full_logo.png)
-
-1. [What is Manufactured Motion?](https://github.com/ManufacturedMotion/Hexapod/wiki/#what-is-manufactured-motion)
-2. [What is a Hexapod?](https://github.com/ManufacturedMotion/Hexapod/wiki/#what-is-a-hexapod)
-3. [Our Hexapod](https://github.com/ManufacturedMotion/Hexapod/wiki/#our-hexapod)
-4. [Project History](https://github.com/ManufacturedMotion/Hexapod/wiki/#project-history)
-5. [Our goals](https://github.com/ManufacturedMotion/Hexapod/wiki/#our-goals)
-
-# What is Manufactured Motion?
-Manufactured Motion is the combined efforts of three recent college graduates with a passion for robotics! You can find out more about our members in our [About Us wiki page](https://github.com/ManufacturedMotion/Hexapod/wiki/About-Us). Our Hexapod project is our first group project post graduation, and we plan to start many more projects too! These projects, all of which are open source, will be hosted on our [ManufacturedMotion github page](https://github.com/ManufacturedMotion)! 
-
-# What is a Hexapod?
-Typically, in robotics, a hexapod refers to a motion control system that has six legs and 3 degrees of freedom both linearly and axially.
 
 # Our Hexapod
 <img src="https://github.com/ManufacturedMotion/Hexapod/blob/main/resources/images/Hex2/danny_bot_4.jpg" width="33%">
 <img src="https://github.com/ManufacturedMotion/Hexapod/blob/main/resources/images/Hex2/dillon_bot_2.jpg" width="33%">
 <img src="https://github.com/ManufacturedMotion/Hexapod/blob/main/resources/images/Hex2/dillon_bot_3.jpg" width="33%">
-
-
-
-
-
-In May of 2023 we set out to design a Hexapod which would primarily be 3D printed and maintain a relatively low cost to build. This OpenSource Hexapod has been designed to serve as a moving platform for you to tinker with and build on top of! We planned for this hexapod to be controlled with a wireless controller, have multiple options for maneuverability, and [stretch goal] utilize machine learning to track and follow objects. 
-
-So far this project has seen two major design iterations; Hex1 and Hex2. We had an amazing time sharing our Hex2 design at OpenSauce 2025 and we have many new ideas and goals for the next iteration, Hex3, which we are already working on! More details about our Hexapod's previous design iterations can be found below. 
 
 # Project History
 ## Hex2
